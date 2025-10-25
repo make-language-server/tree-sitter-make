@@ -1,4 +1,4 @@
-module github.com/tree-sitter-grammars/tree-sitter-make
+module github.com/make-language-server/tree-sitter-make
 
 go 1.22
 
